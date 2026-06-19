@@ -1,0 +1,7 @@
+.git
+.agents
+.codex
+application/logs/*.log
+application/logs/*.err.log
+vendor
+node_modules
